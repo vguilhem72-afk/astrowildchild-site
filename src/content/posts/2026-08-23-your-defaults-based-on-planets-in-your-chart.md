@@ -79,6 +79,6 @@ _If this is landing and you want to work through your own defaults placement by 
 
 _Both links below._
 
-[_Calendly_](https://calendly.com/mare-marepunzalan)
+[_Book a reading_](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 [_Know Thyself_](https://astrowildchild.gumroad.com/l/know-thyself-workbook)_: A Guided Astrology Workbook_

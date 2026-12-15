@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import Newsletter from '../components/Newsletter.astro';
-import CalendlyEmbed from '../components/CalendlyEmbed.astro';
+import BookingCTA from '../components/BookingCTA.astro';
 import { getCollection } from 'astro:content';
 
 const posts = (await getCollection('posts', ({ data }) => !data.draft))
@@ -71,13 +71,13 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
     <Newsletter />
   </section>
 
-  <!-- Calendly -->
+  <!-- Booking -->
   <section class="container-awc py-24">
     <div class="max-w-2xl mx-auto text-center mb-10">
       <div class="text-xs uppercase tracking-[0.25em] text-[color:var(--gold)] mb-3">Sit with me</div>
       <h2 class="font-serif text-4xl md:text-5xl">Book a private session</h2>
       <p class="mt-4 text-[color:var(--ink-faint)]">Natal and transit readings. Choose a time that works — the rest we'll handle together.</p>
     </div>
-    <CalendlyEmbed />
+    <BookingCTA />
   </section>
 </Base>

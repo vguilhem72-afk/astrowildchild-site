@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { BOOKING_URL } from '../components/booking';
 ---
 <Base title="About Mare Punzalan — Astro Wild Child">
   <section class="container-awc py-24 md:py-32">
@@ -16,8 +17,9 @@ import Base from '../layouts/Base.astro';
         <p>I write, I publish, and I co-designed <a href="/astrodesk">Astrodesk</a> — the professional desk I wished I had at my own consulting table. It's built for practitioners who want the chart, the transits and the map ready when a client sits down.</p>
       </div>
 
-      <div class="mt-16 flex gap-4">
-        <a href="/work-with-me" class="btn btn-primary">Work with me</a>
+      <div class="mt-16 flex flex-wrap gap-4">
+        <a href={BOOKING_URL} target="_blank" rel="noopener" class="btn btn-primary">Book a reading</a>
+        <a href="/work-with-me" class="btn btn-ghost">Work with me</a>
         <a href="/contact" class="btn btn-ghost">Say hi</a>
       </div>
     </div>

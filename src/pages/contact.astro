@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { BOOKING_URL } from '../components/booking';
 ---
 <Base title="Contact Mare — Astro Wild Child">
   <section class="container-awc py-24 md:py-32">
@@ -12,6 +13,10 @@ import Base from '../layouts/Base.astro';
       <p class="mt-6 text-lg text-[color:var(--ink-faint)] text-center leading-relaxed">
         For readings, book directly via the <a href="/work-with-me" class="underline decoration-[color:var(--gold)]/50">work with me</a> page. For everything else — collaborations, press, thoughtful questions — write below.
       </p>
+
+      <div class="mt-8 flex justify-center">
+        <a href={BOOKING_URL} target="_blank" rel="noopener" class="btn btn-primary">Book a reading →</a>
+      </div>
 
       <form id="contact-form" class="mt-12 space-y-5" novalidate>
         <div>

@@ -27,5 +27,3 @@ Toronto-Canada
 [info@astrowildchild.com](mailto:info@astrowildchild.com "info@astrowildchild.com")
 
 ![https://astrowildchild.com/wp-content/uploads/2022/01/6.png](/images/uploads/2022/01/6.png)
-
-<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async=""></script>

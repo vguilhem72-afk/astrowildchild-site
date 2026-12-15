@@ -34,5 +34,3 @@ TWITTER
 [FACEBOOK](https://www.facebook.com/astrowildchild/ "FACEBOOK")
 
 ![https://astrowildchild.com/wp-content/uploads/2025/11/MeRedSweater-320x424.jpg](/images/uploads/2025/11/MeRedSweater-320x424.jpg)
-
-<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async=""></script>

@@ -113,4 +113,4 @@ The six axes are the chord progression of your chart.
 
 _If you want to work through your own chart axis by axis, my guided workbook_ [**_Know Thyself_** ](https://www.amazon.ca/Know-Thyself-Astrology-Workbook-Interpretation/dp/1069162256/ref=sr_1_3?crid=FQWZ5Q99R4EG&dib=eyJ2IjoiMSJ9.5oXXhSJVZWa0gdLvpstEWoTLBHDrXBe7l5EqSsBhnJlCIODcunRkz7UztLaKI0s4izpJGLov4d2HrrEWD5JXs-L_8FIZ8W7G52DNVhST1gw.pEvI645plwwljJxolcvdmmLHXYbWIvFRAAI2wGiHNsI&dib_tag=se&keywords=mare+punzalan&qid=1789111454&sprefix=mare+punza%2Caps%2C591&sr=8-3)_walks you through every piece: the axes, the planets, the aspects, and the way they all talk to each other. Or if you'd rather have someone read the pattern for you, book a session and we'll map it together._
 
-[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)

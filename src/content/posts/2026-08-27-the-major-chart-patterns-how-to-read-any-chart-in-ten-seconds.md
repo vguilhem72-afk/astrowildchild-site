@@ -163,4 +163,4 @@ That's it. In under a minute you've read the core energy of the chart. Everythin
 
 _If you want to map your whole chart — pattern, planets, houses, aspects, and the way they all talk to each other — my guided workbook_ [**_Know Thyself_**](https://astrowildchild.com/shop/) _walks you through every piece._
 
-_And if you'd rather have someone read it for you, book a session and we'll go through your pattern and what it's asking of you._
+_And if you'd rather have someone read it for you, [book a session](https://calendar.app.google/qPPYtPA1YjdrGTG89) and we'll go through your pattern and what it's asking of you._

@@ -1,37 +1,33 @@
 ---
 import Base from '../layouts/Base.astro';
-import CalendlyEmbed from '../components/CalendlyEmbed.astro';
+import BookingCTA from '../components/BookingCTA.astro';
+import { BOOKING_URL } from '../components/booking';
 
-const CAL = 'https://calendly.com/mare-marepunzalan';
 const services = [
   {
     name: 'Birth Chart — Full Picture',
     duration: '1 hr 30 min',
     price: '$200 USD',
     description: 'A complete read of your natal chart. Personality, purpose, patterns, and what you came here to do. The main session.',
-    url: `${CAL}/1-5-hr-meeting`,
-  },
+      },
   {
     name: 'Synastry Session',
     duration: '2 hr',
     price: '$300 USD',
     description: 'Two charts side by side. Romantic, business, family — the mechanics of how you meet each other.',
-    url: `${CAL}/synastry`,
-  },
+      },
   {
     name: 'Intro Session',
     duration: '30 min',
     price: '$50 USD',
     description: 'A first look. One focused question, one theme, or a light read to see if we click.',
-    url: `${CAL}/30min`,
-  },
+      },
   {
     name: 'Quicky Session',
     duration: '15 min',
     price: '$30 USD',
     description: 'A single specific question — a transit, a decision, a moment. Fast, direct, useful.',
-    url: `${CAL}/15-min-session`,
-  },
+      },
 ];
 ---
 <Base title="Work with Mare — Astrology Readings & Sessions">
@@ -51,7 +47,7 @@ const services = [
 
     <div class="mt-16 grid gap-6 md:grid-cols-2">
       {services.map((s) => (
-        <a href={s.url} target="_blank" rel="noopener" class="card p-8 group block transition-transform duration-200 hover:-translate-y-[2px] hover:border-[color:var(--gold)]">
+        <a href={BOOKING_URL} target="_blank" rel="noopener" class="card p-8 group block transition-transform duration-200 hover:-translate-y-[2px] hover:border-[color:var(--gold)]">
           <div class="flex items-baseline justify-between gap-4">
             <h3 class="font-serif text-2xl text-[color:var(--ink)] group-hover:text-[color:var(--gold-bright)] transition-colors">{s.name}</h3>
             <span class="text-sm text-[color:var(--gold)] whitespace-nowrap">{s.price}</span>
@@ -67,8 +63,9 @@ const services = [
       <div class="max-w-2xl mx-auto text-center mb-10">
         <div class="text-xs uppercase tracking-[0.25em] text-[color:var(--gold)] mb-3">Booking</div>
         <h2 class="font-serif text-4xl md:text-5xl">Pick your time</h2>
+        <p class="mt-4 text-[color:var(--ink-faint)]">Choose your session type and a time that works on the booking calendar.</p>
       </div>
-      <CalendlyEmbed />
+      <BookingCTA />
     </div>
   </section>
 </Base>

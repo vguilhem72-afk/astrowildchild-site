@@ -124,10 +124,4 @@ _Both links below._
 
 [_Know Thyself-_](https://www.amazon.ca/Know-Thyself-Astrology-Workbook-Interpretation/dp/1069162256/ref=sr_1_1?crid=3KZ6D50AE5968&dib=eyJ2IjoiMSJ9.IkjMF-1bU2yF3jn3sS-MFA.U1vJXKcUjTVQKbh27EX485YA_L7RTzzF3w-xrQVuc-s&dib_tag=se&keywords=know+thyself+mare+punzalan&qid=1788361596&sprefix=know+thyself+mare+punzalan%2Caps%2C556&sr=8-1)_-A guided Astrology Workbook_
 
-_<!-- Calendly inline widget begin -->_
-
-_<div class="calendly-inline-widget" data-url="https://calendly.com/mare-marepunzalan" style="min-width:320px;height:700px;"></div>_
-
-_<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>_
-
-_<!-- Calendly inline widget end -->_
+[_Book a reading_](https://calendar.app.google/qPPYtPA1YjdrGTG89)

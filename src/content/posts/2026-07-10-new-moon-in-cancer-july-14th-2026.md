@@ -62,7 +62,7 @@ Plant the seed of genuine personal renewal — the version of yourself that inte
 
 Every rising sign breakdown above gives you the collective framework for how this New Moon and its surrounding planetary configuration is activating your chart. But the complete picture — **the specific degrees** being activated, **the exact aspects forming** between this New Moon and your natal planets, and what that means precisely for your specific life right now — is personal to your chart alone.
 
-A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 **LEO RISING**
 
@@ -92,7 +92,7 @@ Plant the seed of genuine inner release — let what needs to complete, complete
 
 Every rising sign breakdown above gives you the collective framework for how this New Moon and its surrounding planetary configuration is activating your chart. But the complete picture — **the specific degrees** being activated, **the exact aspects forming** between this New Moon and your natal planets, and what that means precisely for your specific life right now — is personal to your chart alone.
 
-A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 * * *
 
@@ -124,7 +124,7 @@ Plant the seed of genuine community belonging and collective vision. Jupiter’s
 
 Every rising sign breakdown above gives you the collective framework for how this New Moon and its surrounding planetary configuration is activating your chart. But the complete picture — **the specific degrees** being activated, **the exact aspects forming** between this New Moon and your natal planets, and what that means precisely for your specific life right now — is personal to your chart alone.
 
-A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 * * *
 
@@ -158,7 +158,7 @@ Plant the seed of genuine professional purpose — the career direction that is 
 
 Every rising sign breakdown above gives you the collective framework for how this New Moon and its surrounding planetary configuration is activating your chart. But the complete picture — **the specific degrees** being activated, **the exact aspects forming** between this New Moon and your natal planets, and what that means precisely for your specific life right now — is personal to your chart alone.
 
-A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 * * *
 
@@ -190,7 +190,7 @@ Plant the seed of genuine philosophical expansion — the belief system, the edu
 
 Every rising sign breakdown above gives you the collective framework for how this New Moon and its surrounding planetary configuration is activating your chart. But the complete picture — **the specific degrees** being activated, **the exact aspects forming** between this New Moon and your natal planets, and what that means precisely for your specific life right now — is personal to your chart alone.
 
-A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 * * *
 
@@ -222,7 +222,7 @@ Plant the seed of a genuinely fulfilling daily life — the work, the health pra
 
 Every rising sign breakdown above gives you the collective framework for how this New Moon and its surrounding planetary configuration is activating your chart. But the complete picture — **the specific degrees** being activated, **the exact aspects forming** between this New Moon and your natal planets, and what that means precisely for your specific life right now — is personal to your chart alone.
 
-A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 * * *
 
@@ -254,7 +254,7 @@ Plant the seed of genuine authentic communication — the voice, the ideas, and 
 
 Every rising sign breakdown above gives you the collective framework for how this New Moon and its surrounding planetary configuration is activating your chart. But the complete picture — **the specific degrees** being activated, **the exact aspects forming** between this New Moon and your natal planets, and what that means precisely for your specific life right now — is personal to your chart alone.
 
-A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 * * *
 
@@ -288,7 +288,7 @@ Plant the seed of genuine emotional foundation — the home, the family dynamic,
 
 Every rising sign breakdown above gives you the collective framework for how this New Moon and its surrounding planetary configuration is activating your chart. But the complete picture — **the specific degrees** being activated, **the exact aspects forming** between this New Moon and your natal planets, and what that means precisely for your specific life right now — is personal to your chart alone.
 
-A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 **GEMINI RISING**
 
@@ -322,7 +322,7 @@ Plant the seed of genuine embodied self-worth — the conviction that what you e
 
 Every rising sign breakdown above gives you the collective framework for how this New Moon and its surrounding planetary configuration is activating your chart. But the complete picture — **the specific degrees** being activated, **the exact aspects forming** between this New Moon and your natal planets, and what that means precisely for your specific life right now — is personal to your chart alone.
 
-A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 * * *
 
@@ -360,7 +360,7 @@ Plant the seed of genuine deep intimacy and psychological transformation — the
 
 Every rising sign breakdown above gives you the collective framework for how this New Moon and its surrounding planetary configuration is activating your chart. But the complete picture — **the specific degrees** being activated, **the exact aspects forming** between this New Moon and your natal planets, and what that means precisely for your specific life right now — is personal to your chart alone.
 
-A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 * * *
 
@@ -426,6 +426,6 @@ Plant the seed of genuine joy and romantic aliveness — the love that fills you
 
 Every rising sign breakdown above gives you the collective framework for how this New Moon and its surrounding planetary configuration is activating your chart. But the complete picture — the specific degrees being activated, the exact aspects forming between this New Moon and your natal planets, and what that means precisely for your specific life right now — is personal to your chart alone.
 
-A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[https://calendly.com/mare-marepunzalan](https://calendly.com/mare-marepunzalan)
+A reading gives you that complete and precise picture. Your chart already has the map. The New Moon, the support, and the way through are all in there. >>>[Book a reading](https://calendar.app.google/qPPYtPA1YjdrGTG89)
 
 ![](/images/uploads/2025/12/2-Practice-Know-Thyself-640x808.png)And if you want to go deeper into your chart, I guide you through step-by-step in my astrology workbook [Know Thyself.](https://www.amazon.ca/Know-Thyself-Astrology-Workbook-Interpretation/dp/1069162256/ref=sr_1_6?crid=1VMSQXJCTBC7K&dib=eyJ2IjoiMSJ9.aecf6FLKsa_nOe_R8WxXA_Ukg8-82Gh12sfxxhbVut88CrlWReiAw1Md6gZtufkp7kKvbnUN_Ku6oASjc4g_UGDH5ADRUSldPY28BRLg0HDhM0yk22ZkjBc4HSzdzB66Lc8wjNGzWvkwFI7WgjtF7nzufTjD6WW6h80C6EMcMsuFOVIsaKUwG2drhnem5aq_DUhP78sSlL4eVHcFxM1l86tpcFdIiocJJunOtg_0xpXdfzCgsh2UxyIOvFuVCi0Mn0H6rYRz-j2CBHihfq-EBQVBJKvLG_OLCVUp59kVx5A.NNJ1U7kP-LLBiVzgpMlxV-dXdekBalzgpAwCQfkAzS0&dib_tag=se&keywords=know+thyself&qid=1783526116&sprefix=know+thyself%2Caps%2C885&sr=8-6)

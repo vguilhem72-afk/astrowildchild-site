@@ -1,4 +1,5 @@
 ---
+import { BOOKING_URL } from './booking';
 const nav = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
@@ -34,6 +35,7 @@ const path = Astro.url.pathname;
     </nav>
 
     <div class="flex items-center gap-3">
+      <a href={BOOKING_URL} target="_blank" rel="noopener" class="btn btn-primary hidden lg:inline-flex !py-2 !px-4 !text-xs">Book a reading</a>
       <!-- Mare 2026-09-14 : search button (magnifying glass) -->
       <button
         id="search-toggle"
@@ -58,6 +60,7 @@ const path = Astro.url.pathname;
       {nav.map((item) => (
         <a href={item.href} class="text-sm uppercase tracking-[0.15em] text-[color:var(--ink-soft)] py-1">{item.label}</a>
       ))}
+      <a href={BOOKING_URL} target="_blank" rel="noopener" class="text-sm uppercase tracking-[0.15em] text-[color:var(--gold-bright)] py-1">Book a reading</a>
     </nav>
   </div>
 </header>

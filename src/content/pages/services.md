@@ -15,5 +15,3 @@ type: "page"
 
 ![
 ](/images/uploads/2018/02/dark_top_divider.png)
-
-<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async=""></script>

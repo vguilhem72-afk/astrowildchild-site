@@ -1,4 +1,5 @@
 ---
+import { BOOKING_URL } from './booking';
 const year = new Date().getFullYear();
 ---
 <footer class="mt-32 border-t border-white/5 bg-[color:var(--wine-deep)]/40">
@@ -19,6 +20,7 @@ const year = new Date().getFullYear();
       <ul class="space-y-2 text-sm">
         <li><a href="/about">About Mare</a></li>
         <li><a href="/work-with-me">Work with Me</a></li>
+        <li><a href={BOOKING_URL} target="_blank" rel="noopener">Book a reading</a></li>
         <li><a href="/shop">Shop</a></li>
         <li><a href="/blog">Journal</a></li>
         <li><a href="/astrodesk">Astrodesk (astrology software)</a></li>
