@@ -1,0 +1,9 @@
+---
+// <img> with an inline blurred placeholder (LQIP) painted as its own background.
+// No wrapper, no size change: the markup is the original <img> plus a style + data attribute.
+import { lqip, lqipStyle } from '../lib/lqip';
+const { src, style, ...rest } = Astro.props;
+const bg = await lqip(src);
+const st = bg ? [lqipStyle(bg), style].filter(Boolean).join(';') : style;
+---
+<img src={src} {...rest} style={st} data-lqip={bg ? '' : undefined} />

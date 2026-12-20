@@ -92,6 +92,21 @@ const canonical = new URL(Astro.url.pathname, Astro.site).toString();
         }
       ]
     })} />
+    <script is:inline>
+      // Blur-up: once a real image has loaded, drop its placeholder and ease in.
+      document.addEventListener('load', function (e) {
+        var i = e.target;
+        if (i && i.tagName === 'IMG' && i.hasAttribute('data-lqip')) {
+          i.style.backgroundImage = 'none';
+          i.classList.add('lqip-fade');
+        }
+      }, true);
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('img[data-lqip]').forEach(function (i) {
+          if (i.complete && i.naturalWidth) i.style.backgroundImage = 'none';
+        });
+      });
+    </script>
   </head>
   <body>
     <Header />

@@ -1,4 +1,5 @@
 ---
+import BlurImg from '../components/BlurImg.astro';
 import Base from '../layouts/Base.astro';
 import BookingCTA from '../components/BookingCTA.astro';
 import { BOOKING_URL } from '../components/booking';
@@ -41,7 +42,7 @@ const services = [
         </p>
       </div>
       <div class="hidden md:block">
-        <img src="/images/mare-warm.jpg" alt="Mare Punzalan — Astro Wild Child" width="320" height="427" class="rounded-lg object-cover w-full aspect-[3/4] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.5)] border border-[color:var(--gold)]/15" loading="lazy" />
+        <BlurImg src="/images/mare-warm.jpg" alt="Mare Punzalan — Astro Wild Child" width="320" height="427" class="rounded-lg object-cover w-full aspect-[3/4] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.5)] border border-[color:var(--gold)]/15" loading="lazy" />
       </div>
     </div>
 

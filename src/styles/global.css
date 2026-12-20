@@ -201,3 +201,8 @@ a:hover {
   margin-inline: auto;
   padding-inline: 1.5rem;
 }
+
+/* Blur-up (LQIP): real image eases in from blur once loaded. */
+@keyframes lqip-in { from { filter: blur(10px); } to { filter: blur(0); } }
+img.lqip-fade { animation: lqip-in 0.45s ease-out; }
+@media (prefers-reduced-motion: reduce) { img.lqip-fade { animation: none; } }

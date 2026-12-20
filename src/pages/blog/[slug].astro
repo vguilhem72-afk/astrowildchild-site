@@ -1,4 +1,5 @@
 ---
+import BlurImg from '../../components/BlurImg.astro';
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
 import Newsletter from '../../components/Newsletter.astro';
@@ -52,7 +53,7 @@ const dateStr = post.data.date.toLocaleDateString('en-US', { month: 'long', day:
 
     {post.data.featured_image && (
       <div class="container-awc max-w-4xl mb-16">
-        <img
+        <BlurImg
           src={post.data.featured_image}
           alt={post.data.title}
           class="w-full aspect-[16/9] object-cover rounded-sm border border-white/10 shadow-[0_20px_60px_rgba(0,0,0,.5)]"

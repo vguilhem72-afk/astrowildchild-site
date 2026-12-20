@@ -1,4 +1,5 @@
 ---
+import BlurImg from './BlurImg.astro';
 export interface Props {
   href: string;
   title: string;
@@ -13,7 +14,7 @@ const dateStr = date.toLocaleDateString('en-US', { month: 'long', day: 'numeric'
 <a href={href} class="card block group">
   {image && (
     <div class="aspect-[16/10] overflow-hidden bg-[color:var(--wine-deep)]">
-      <img
+      <BlurImg
         src={image}
         alt={title}
         loading="lazy"
